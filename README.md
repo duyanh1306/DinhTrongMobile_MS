@@ -2,6 +2,16 @@
 
 Hệ thống quản lý cho Dinh Trong Mobile - một ứng dụng web full-stack được xây dựng với React, Express, MongoDB và Docker.
 
+## Tài liệu Dự án & Sơ đồ Hệ thống
+
+* **[Thư mục Tài liệu Dự án Đầy đủ (Google Drive)](https://drive.google.com/drive/folders/1QzQ0zc-ci6ulxWgfMjbMlrYpHhZhsXvS?usp=drive_link)**
+* **Các tài liệu kỹ thuật chính:**
+  * [Đặc tả Thiết kế Phần mềm — Software Design Specification (Report 4)](https://drive.google.com/file/d/1ymiGMzwsDb3IbivjnUGf3sKAgs1Z2WkD/view?usp=drivesdk) — Kiến trúc hệ thống, package diagram, thiết kế cơ sở dữ liệu, class & sequence diagram
+  * [Đặc tả Yêu cầu Phần mềm — Software Requirement Specification (Report 3)](https://drive.google.com/file/d/1E-roFrf3ANsjTm8WiXyDwAPyD_udXblP/view?usp=drivesdk) — Context diagram, use case diagram, luồng màn hình (screen flows) và sơ đồ thực thể liên kết (ERD)
+  * [Hướng dẫn Sử dụng & Triển khai — Software User Guides (Report 6)](https://drive.google.com/file/d/1cz5SA06VFQwgt8pwYvff4epahe6B1rzM/view?usp=drivesdk) — Hướng dẫn cài đặt môi trường, triển khai lên VPS và luồng sử dụng theo từng vai trò
+  * [Tài liệu Kiểm thử — Test Documentation (Report 5)](https://drive.google.com/file/d/1sQ1pPiIB4I24wGtFJzB3VrqsZZQhH-u1/view?usp=drivesdk) — Phạm vi kiểm thử, chiến lược kiểm thử và tổng hợp kết quả QA
+  * [Báo cáo Tổng kết Đồ án — Final Capstone Report (Report 7)](https://drive.google.com/file/d/1Or1SGjqmA9TnojFQ1K2xi8Ahb5zC41e_/view?usp=drivesdk) — Báo cáo tổng hợp hoàn chỉnh của toàn bộ dự án
+
 ## Mục lục
 - [Yêu cầu hệ thống](#yêu-cầu-hệ-thống)
 - [Chạy với Docker](#chạy-với-docker)
